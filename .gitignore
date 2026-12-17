@@ -1,0 +1,7 @@
+# Generated credentials
+userforge_credentials.txt
+credentials.txt
+
+# Temporary files
+*.tmp
+*.log
