@@ -70,7 +70,7 @@ Instead of repeatedly executing individual commands, the script automates accoun
 **Run UserForge:**
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/DIVESH-NM/LINUX_TOOLS.git
 cd LINUX_TOOLS
 
 chmod +x userforge.sh
